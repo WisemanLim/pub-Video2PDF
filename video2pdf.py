@@ -259,7 +259,7 @@ def main(param=None):
     pdf_filename = '{pdf_filename}.pdf'.format(pdf_filename=filename.split('.')[0])
     # compress pdf only
     if (processing == 'cmp'):
-        # pdf_filename = '/Users/wisemanlim/Downloads/Study/완벽한IT인프라구축을위한Doker(최종).pdf'
+        # pdf_filename = './pdf/완벽한IT인프라구축을위한Doker(최종).pdf'
         compress_pdf(pdf_filename=pdf_filename, quality=3) # quality 4->3(ebook)으로 변경
 
     if ((processing == 'full') or (processing == 'cnv')):
